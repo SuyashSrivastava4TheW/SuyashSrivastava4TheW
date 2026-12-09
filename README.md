@@ -53,12 +53,15 @@
 </p>
 
 <p align="center">
-  RAG &nbsp; • &nbsp; LLMs &nbsp; • &nbsp; Embeddings
-  &nbsp; • &nbsp; Semantic Search
+  <img src="https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LLMs-Large%20Language%20Models-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Spring%20AI-LLM%20Integration-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
 </p>
 
 <p align="center">
-  <sub>Spring AI • Gemini API • Cosine Similarity • Document Retrieval</sub>
+  <img src="https://img.shields.io/badge/Embeddings-Vector%20Representations-0891B2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Semantic%20Search-Context%20Retrieval-0D9488?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Cosine%20Similarity-Vector%20Matching-7C3AED?style=for-the-badge"/>
 </p>
 
 ---
