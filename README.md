@@ -47,13 +47,18 @@
 </p>
 
 <h3 align="center">AI & Generative AI</h3>
+
 <p align="center">
-  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="45" alt="Gemini"/>
-  <img src="https://cdn.simpleicons.org/spring/6DB33F" height="45" alt="Spring AI"/>
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="48" alt="Google Gemini"/>
 </p>
 
 <p align="center">
-  **RAG** &nbsp; • &nbsp; **LLMs** &nbsp; • &nbsp; **Embeddings** &nbsp; • &nbsp; **Semantic Search**
+  RAG &nbsp; • &nbsp; LLMs &nbsp; • &nbsp; Embeddings
+  &nbsp; • &nbsp; Semantic Search
+</p>
+
+<p align="center">
+  <sub>Spring AI • Gemini API • Cosine Similarity • Document Retrieval</sub>
 </p>
 
 ---
