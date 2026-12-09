@@ -20,15 +20,106 @@
 <h2 align="center">👨‍💻 About Me</h2>
 
 <p align="center">
-  I'm a Computer Science Engineering student and aspiring Software Engineer
-  passionate about backend development and problem-solving.
+  Computer Science Engineering student passionate about Backend Development
+  and AI-powered applications.
 </p>
 
-- 🔭 Currently building backend applications using **Java & Spring Boot**.
-- 🌱 Exploring **system design, backend architecture, and scalable APIs**.
-- 💻 Solving Data Structures & Algorithms problems using **C++**.
-- 🚀 Interested in building practical applications and learning new technologies.
-- 🎯 Working towards becoming a strong Backend Developer / SDE.
+- 🔭 Building backend applications using Java & Spring Boot.
+- 🤖 Exploring AI Engineering, RAG architectures, and LLM integrations.
+- 🧠 Working with embeddings, semantic search, and document retrieval.
+- 💻 Solving Data Structures & Algorithms problems using C++.
+- 🚀 Interested in scalable backend systems and intelligent applications.
+- 🎯 Aspiring Backend Developer / Software Engineer.
 
 ---
+
+
+
+<h2 align="center">🛠️ Tech Stack & Technologies</h2>
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,cpp,js"/>
+</p>
+
+<h3 align="center">Backend Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=spring,mysql,hibernate,maven"/>
+</p>
+
+<h3 align="center">AI & LLM Technologies</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/RAG-Architecture-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LLMs-Integration-412991?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Spring_AI-Framework-6DB33F?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Google_Gemini-LLM-4285F4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Embeddings-Semantic_Search-orange?style=for-the-badge"/>
+</p>
+
+<h3 align="center">Tools & Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode"/>
+</p>
+
+---
+
+
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">Task Manager REST API</h3>
+<div align="center">
+<p>
+A full-stack task management application featuring secure JWT authentication, user-specific task management, and RESTful APIs.
+</p>
+<p><strong>Java | Spring Boot | Spring Security | JWT | Hibernate | MySQL | React</strong></p>
+<a href="https://github.com/SuyashSrivastava4TheW/TaskManagerRestAPI">
+<img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://task-manager-rest-api-ten.vercel.app/">
+<img src="https://img.shields.io/badge/Live-Demo-38BDF8?style=for-the-badge"/>
+</a>
+</div>
+</td>
+
+<td width="50%" valign="top">
+<h3 align="center">AI Document Assistant (RAG)</h3>
+<div align="center">
+<p>
+An AI-powered document question-answering system that uses Retrieval-Augmented Generation (RAG) to provide context-aware answers from uploaded PDF documents.
+</p>
+<p><strong>Java | Spring Boot | Spring AI | Gemini | MySQL | LLMs</strong></p>
+<p>
+<strong>Core Concepts:</strong><br/>
+PDF Extraction • Text Chunking • Embeddings • Cosine Similarity • Semantic Retrieval • RAG Pipeline
+</p>
+<a href="https://github.com/SuyashSrivastava4TheW/AI-Document-Assistant">
+<img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github"/>
+</a>
+</div>
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">Multithreaded Web Server</h3>
+<div align="center">
+<p>
+A multithreaded web server demonstrating concurrent client request handling and core networking concepts.
+</p>
+<p><strong>Java | Multithreading | Socket Programming | Networking</strong></p>
+<a href="https://github.com/SuyashSrivastava4TheW/Multithreaded-web-server">
+<img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github"/>
+</a>
+</div>
+</td>
+</tr>
+</table>
+
+---
+
+
 
