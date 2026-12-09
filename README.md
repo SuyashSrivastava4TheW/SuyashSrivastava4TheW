@@ -121,5 +121,51 @@ A multithreaded web server demonstrating concurrent client request handling and 
 
 ---
 
+---
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SuyashSrivastava4TheW&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuyashSrivastava4TheW&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="60%" src="https://streak-stats.demolab.com?user=SuyashSrivastava4TheW&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<h2 align="center">📈 Contribution Activity</h2>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SuyashSrivastava4TheW&theme=tokyo-night&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/SuyashSrivastava4TheW/SuyashSrivastava4TheW/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Building, learning, and improving one commit at a time."
+
+⭐ Thanks for visiting my profile!
+
+</div>
+
 
 
