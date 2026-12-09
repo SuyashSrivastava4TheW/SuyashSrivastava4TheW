@@ -16,3 +16,19 @@
 </div>
 
 ---
+
+<h2 align="center">👨‍💻 About Me</h2>
+
+<p align="center">
+  I'm a Computer Science Engineering student and aspiring Software Engineer
+  passionate about backend development and problem-solving.
+</p>
+
+- 🔭 Currently building backend applications using **Java & Spring Boot**.
+- 🌱 Exploring **system design, backend architecture, and scalable APIs**.
+- 💻 Solving Data Structures & Algorithms problems using **C++**.
+- 🚀 Interested in building practical applications and learning new technologies.
+- 🎯 Working towards becoming a strong Backend Developer / SDE.
+
+---
+
