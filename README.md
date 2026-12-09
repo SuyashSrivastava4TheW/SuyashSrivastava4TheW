@@ -152,7 +152,7 @@ A multithreaded web server demonstrating concurrent client request handling and 
 <h2 align="center">🐍 Contribution Snake</h2>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SuyashSrivastava4TheW/output/github-contribution-grid-snake-dark.svg"
+  <img src="https://raw.githubusercontent.com/SuyashSrivastava4TheW/SuyashSrivastava4TheW/output/github-contribution-grid-snake-dark.svg"
        width="100%"
        alt="Contribution Snake"/>
 </div>
